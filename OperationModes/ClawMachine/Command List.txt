@@ -1,4 +1,4 @@
-In shellshock run:
+In powershell cmd line run:
 
 first CD to the project folder 
 
@@ -11,7 +11,7 @@ Note: Bug with stalling when the misalignment gets really bad, no way to fix it 
 
 COMMANDS:
 
-cd C:\Users\Rain Chen\Downloads\plotter-py-claw\plotter-py
+cd \EN1-Final-Project-Files\OperationModes\ClawMachine
 
 py remote -m mpremote run hub_x1.py
 
