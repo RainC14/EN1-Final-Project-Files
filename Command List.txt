@@ -1,0 +1,24 @@
+In shellshock run:
+
+first CD to the project folder 
+
+then run the hub files for all 4 of them
+
+then run the python file on computer
+
+Note: Bug with stalling when the misalignment gets really bad, no way to fix it due to how flexible lego is
+
+
+COMMANDS:
+
+cd C:\Users\Rain Chen\Downloads\plotter-py-claw\plotter-py
+
+py remote -m mpremote run hub_x1.py
+
+py remote -m mpremote run hub_x2.py
+
+py remote -m mpremote run hub_y_claw.py
+
+py remote -m mpremote run hub_dpad.py
+
+py clawmachine.py
