@@ -1,0 +1,19 @@
+{
+  "x_left": 72,
+  "x_right": 1372,
+  "y_top": 53,
+  "y_bottom": 1005,
+  "pen_up": 9,
+  "pen_down": 108,
+  "home_mode": "auto",
+  "travel_x": 1444,
+  "travel_y": 1058,
+  "x_bounds": [
+    5,
+    95
+  ],
+  "y_bounds": [
+    5,
+    95
+  ]
+}
